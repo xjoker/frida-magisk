@@ -1,6 +1,6 @@
 {
-  "version": "17.32.2",
-  "versionCode": 173202,
-  "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.32.2/frida-magisk-17.32.2-universal.zip",
+  "version": "17.32.3",
+  "versionCode": 173203,
+  "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.32.3/frida-magisk-17.32.3-universal.zip",
   "changelog": "https://raw.githubusercontent.com/xjoker/frida-magisk/main/update/official-changelog.md"
 }
